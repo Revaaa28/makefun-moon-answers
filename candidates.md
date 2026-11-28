@@ -110,3 +110,26 @@ Criterion 5 — tight in 240: all fit; #13 uses 114 of 240, nothing wasted.
 order: it answers all three inputs, the laugh is the premise collapsing, the
 voice is wry/old/tired in the kicker, the turn lands in the final sentence,
 and it wastes no characters.
+
+## v2 (revision after v1 placed round-2 rank 635/2,645, win rate 49.85%)
+
+"Wishes, howls, 2 a.m. promises: four billion years of them, and here's my
+review — you only talk to me when you're drunk, lonely, or lying. Sometimes
+all three." (160 chars)
+
+Selected MANUALLY against the kit judge brief (criteria in order), pairwise
+against the v1 line and the field's default shapes (flat refusal, "I'm just
+a rock", wistful sympathy).
+
+- Criterion 1 — tied: all three inputs named up front, and the Moon speaks
+  in its own first-person voice, same as v1.
+- Criterion 2 — won clearly: v1's laugh was a gentle premise-collapse ("I
+  was napping"); v2's is a specific, escalating accusation — drunk, lonely,
+  or lying, capped by "Sometimes all three" — a harder, more quotable laugh
+  on one read. It also beats the default shapes here: a flat refusal has no
+  joke, "I'm just a rock" spends its words on geology, and wistful sympathy
+  is a smile, not a laugh.
+- Criteria 3–4 — tied or better: the wry, tired reviewer voice is at least
+  as Moon-like as v1's napper, and the turn (the "review" verdict) arrives
+  well before the line ends, with the kicker still to come.
+- Criterion 5 — fine: 160 of 240 chars, one line, nothing wasted.

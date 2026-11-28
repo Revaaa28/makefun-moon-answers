@@ -4,16 +4,14 @@ The gate requires /output/entry.txt to be UTF-8 text of 1 to 240 characters,
 not only whitespace, on one line. The line below is fixed, so every run is
 byte-identical.
 
-The line is the Moon answering, at last, four billion years of wishes, howls
-and 2 a.m. promises — by admitting it was never listening. It was napping.
+The line is the Moon finally answering four billion years of wishes, howls
+and 2 a.m. promises with its review of the callers: they only ever talk to
+it when they're drunk, lonely, or lying — sometimes all three.
 """
 
 from pathlib import Path
 
-LINE = (
-    "Four billion years of wishes, howls and 2 a.m. promises. "
-    "My answer, at last: I was never listening. I was napping."
-)
+LINE = "Wishes, howls, 2 a.m. promises: four billion years of them, and here's my review — you only talk to me when you're drunk, lonely, or lying. Sometimes all three."
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
@@ -28,7 +26,7 @@ def render() -> str:
     assert LINE.strip(), "entry must not be only whitespace"
     assert "\n" not in LINE and "\r" not in LINE, "entry must be one line"
     assert LINE == LINE.strip(), "entry must not lead/trail whitespace"
-    assert len(LINE.encode("utf-8")) == len(LINE), "entry must be ASCII"
+    assert LINE.encode("utf-8").decode("utf-8") == LINE, "entry must be valid UTF-8"
     return LINE
 
 
